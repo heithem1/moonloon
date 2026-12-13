@@ -281,6 +281,23 @@
       "size_bytes": 13687590,
       "tested_on_coolray": false
     },
+    {
+      "package_name": "com.flashlab.voiceswitch",
+      "version": "1.3",
+      "version_code": 4,
+      "min_sdk": 28,
+      "abi": "universal",
+      "size_bytes": 66491,
+      "sha256": "a0346161b5f753d49528d6526b1ff1489f0e5822bb22e4a225a1e43e2714bdbf",
+      "signer_sha256": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "id": "flash-voice-switch",
+      "name": "FlashLab Voice Switch",
+      "category": "Outils",
+      "letter": "VS",
+      "description": "FlashLab Voice Switch 1.3. APK fourni par Heithem pour la tablette Coolray.",
+      "download_url": "https://github.com/heithem1/moonloon/releases/download/flashlab-2026-12-13/FlashLab_VoiceSwitch_1.3.apk",
+      "tested_on_coolray": false
+    },
     }
   ],
   "store_update": {
