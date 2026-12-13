@@ -1,0 +1,9 @@
+FlashLab Store — mise à jour du 13 décembre 2026
+
+1. Créer une release GitHub dans heithem1/moonloon, tag : flashlab-2026-12-13.
+2. Joindre les quatre APK de ce dossier à cette release puis la publier.
+3. Remplacer catalog.json à la racine du dépôt par celui de ce dossier.
+4. Actualiser FlashLab Store après déploiement GitHub Pages.
+
+Dashboard 2.5.1 a une signature différente de Dashboard 2.4.3 du catalogue. Sauvegarder les réglages avant toute désinstallation.
+Les APK sont inchangés ; tailles et SHA-256 dans catalog.json ont été vérifiés. Installation physique non testée.

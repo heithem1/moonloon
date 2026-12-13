@@ -315,6 +315,22 @@
       "download_url": "https://github.com/heithem1/moonloon/releases/download/flashlab-2026-12-13/Maps_11.1.3.apk",
       "tested_on_coolray": false
     },
+    {
+      "package_name": "ver3.ycntivi.off",
+      "version": "3.4",
+      "version_code": 12,
+      "min_sdk": 21,
+      "abi": "arm64-v8a,armeabi-v7a,x86,x86_64",
+      "size_bytes": 11106307,
+      "sha256": "0b7eb336961cd951bc421d487d5c0524f90a6ebe574820ea509f5a254ac68f54",
+      "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
+      "id": "yacine-tv",
+      "name": "Yacine TV",
+      "category": "Vidéo",
+      "letter": "YT",
+      "description": "Yacine TV 3.4. APK fourni par Heithem. Connexion Internet requise.",
+      "download_url": "https://github.com/heithem1/moonloon/releases/download/flashlab-2026-12-13/Yacine_TV_3.4.apk",
+      "tested_on_coolray": false
     }
   ],
   "store_update": {
