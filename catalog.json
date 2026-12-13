@@ -19,6 +19,22 @@
       "size_bytes": 1300485,
       "tested_on_coolray": false
     },
+    {
+      "id": "flash-manager",
+      "name": "FlashLab Gestionnaire",
+      "description": "Gestionnaire des applications en arrière-plan : configuration visible sur les nouvelles voitures, détection de l’accès système ou ADB local autorisé, messages précis et reconnexion. Français noir et or. L’accès doit être autorisé sur chaque nouveau véhicule.",
+      "category": "Outils",
+      "letter": "FG",
+      "package_name": "com.coolray.tasks",
+      "version_code": 5,
+      "version": "1.4",
+      "min_sdk": 28,
+      "abi": "universal",
+      "download_url": "https://heithem1.github.io/moonloon/manager_5_a6370644f0e1.apk",
+      "source_url": "https://heithem1.github.io/moonloon/manager_1_4_source.zip",
+      "sha256": "a6370644f0e12b7e47123daf073a04a111394d2b93b2c059fed67922d6ebc551",
+      "signer_sha256": "e17a6e8357175f78fec8964be85f4b5b60a296d36d5ec22408bdcb7fe2ff64f8",
+      "size_bytes": 90921,
       "tested_on_coolray": false
     },
     {
