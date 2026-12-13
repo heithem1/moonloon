@@ -264,6 +264,23 @@
       "size_bytes": 16448080,
       "tested_on_coolray": true
     },
+    {
+      "id": "vradio",
+      "name": "VRadio 2.9.2",
+      "description": "Radio Internet : stations et favoris. Connexion Internet requise. APK ARM 64 bits fourni par Heithem. Désinstaller l’ancienne version avant installation : certificat de signature différent.",
+      "category": "Musique",
+      "letter": "VR",
+      "package_name": "com.ilv.vradio",
+      "version_code": 90209002,
+      "version": "2.9.2",
+      "min_sdk": 23,
+      "abi": "arm64-v8a",
+      "download_url": "https://heithem1.github.io/moonloon/vradiom.apk",
+      "sha256": "a81faaa25822e5fdc32ecf60db8f1f91fb9926bdaecef021b199f1a3cb3224b9",
+      "signer_sha256": "6215f00baa4bf18bab5792fc796bfc5555917240f14f7c7e672d956888d75c96",
+      "size_bytes": 13687590,
+      "tested_on_coolray": false
+    },
     }
   ],
   "store_update": {
