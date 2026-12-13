@@ -178,6 +178,23 @@
       "sha256": "4226ed5d3031b68208c29f62d80ac421b281fc74201bc4163d98e442d0991a40",
       "signer_sha256": "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba",
       "size_bytes": 472239331
+    },
+    {
+      "package_name": "com.coolray.dash",
+      "version": "2.5.1",
+      "version_code": 69,
+      "min_sdk": 28,
+      "abi": "universal",
+      "size_bytes": 7420931,
+      "sha256": "5ecf1d5a391df635e18f8539fedc270ee81fb3709ad6274c2b4de771bc953b1c",
+      "signer_sha256": "9fe92c21d2ab364bee57f2d32e04fd4cf56ade4ee527e10f5aa4e301142b1141",
+      "id": "dashboard",
+      "name": "FlashLab Dashboard",
+      "category": "Voiture",
+      "letter": "DB",
+      "description": "Dashboard et widgets pour Coolray. Version 2.5.1 fournie par Heithem. Signature différente de la version 2.4.3 du catalogue : sauvegarder les réglages et désinstaller cette ancienne version avant installation. Validation sur véhicule à effectuer.",
+      "download_url": "https://github.com/heithem1/moonloon/releases/download/flashlab-2026-12-13/FlashLab_Dashboard_2.5.1.apk",
+      "tested_on_coolray": false
     }
   ],
   "store_update": {
