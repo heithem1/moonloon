@@ -247,6 +247,23 @@
       "size_bytes": 357871,
       "tested_on_coolray": false
     },
+    {
+      "id": "flash-dock",
+      "name": "FlashLab Dock",
+      "description": "Dock Coolray : 16 emplacements de raccourcis et bouton Arrêt clim. via le gestionnaire natif du lanceur. Gestion du type réel POWER et de la zone véhicule. Arrêt confirmé fonctionnel par Heithem sur son véhicule ; appui long pour copier le diagnostic.",
+      "category": "Voiture",
+      "letter": "FD",
+      "package_name": "com.flyme.auto.systemuiplugin",
+      "version_code": 25060629,
+      "version": "1.6",
+      "min_sdk": 28,
+      "abi": "universal",
+      "download_url": "https://heithem1.github.io/moonloon/dock_25060629_6ccb9e7b8700.apk",
+      "sha256": "6ccb9e7b87003f4563b4c39595971f9c6ce42990decd39fe49dd10ff5e22d602",
+      "signer_sha256": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "size_bytes": 16448080,
+      "tested_on_coolray": true
+    },
     }
   ],
   "store_update": {
