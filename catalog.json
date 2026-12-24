@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "FlashLab · 2026-12-15 · catalogue r2 · liens APK corrigés · Dashboard 2.5.1 · Voice Switch 1.3 · Maps 11.1.3 · Yacine TV 3.4",
+  "revision": "FlashLab · 2026-12-24 · catalogue r3 · Duo 2.0 pilote · Remote Véhicule 2.0.4",
   "apps": [
     {
       "id": "client",
@@ -17,6 +17,40 @@
       "sha256": "554893402d964d558097324d48d87b18311c0cae6e26e2120167772f1b6fd063",
       "signer_sha256": "e17a6e8357175f78fec8964be85f4b5b60a296d36d5ec22408bdcb7fe2ff64f8",
       "size_bytes": 1300485,
+      "tested_on_coolray": false
+    },
+    {
+      "id": "flash-duo",
+      "name": "FlashLab Duo",
+      "description": "Version pilote pour Coolray IHU624G, Android 9, build 405. Coupe la voix et les alertes de Google Maps pour garder le contrôle du volume au volant. Active les commandes des mini-fenêtres et le mode automatique de YouTube ReVanced. À l’arrêt, désactivez MiniYT séparé, ouvrez Duo et choisissez « Activer les deux ». Accès ADB local requis.",
+      "category": "Outils",
+      "letter": "FD",
+      "package_name": "com.flashlab.duo405",
+      "version_code": 3,
+      "version": "2.0",
+      "min_sdk": 28,
+      "abi": "universal",
+      "download_url": "https://heithem1.github.io/moonloon/flash-duo_3_b890d57e957b.apk",
+      "sha256": "b890d57e957bed7894f6f389bc89c7a1f0bb6d066d42a9c5dd1876438ba9e07c",
+      "signer_sha256": "c483b8ea03857de8179c844a02e607b5592141d61648204f6a733958ec7223ae",
+      "size_bytes": 82687,
+      "tested_on_coolray": false
+    },
+    {
+      "id": "flash-remote-car",
+      "name": "FlashLab Remote · Véhicule",
+      "description": "Version pour la tablette du Coolray. Associez votre téléphone équipé de FlashLab Remote sur le même réseau Wi-Fi pour commander les vitres et la climatisation. Installez aussi le module « Commandes véhicule » pour les commandes des ouvrants.",
+      "category": "Voiture",
+      "letter": "FR",
+      "package_name": "com.flashlab.remote.car",
+      "version_code": 26,
+      "version": "2.0.4",
+      "min_sdk": 28,
+      "abi": "universal",
+      "download_url": "https://heithem1.github.io/moonloon/flash-remote-car_26_11fd58e11a18.apk",
+      "sha256": "11fd58e11a18e129036541b5bcf23bfce648f46ae0713735e9b8cc541b337e78",
+      "signer_sha256": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "size_bytes": 2196451,
       "tested_on_coolray": false
     },
     {
